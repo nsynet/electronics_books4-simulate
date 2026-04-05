@@ -1,0 +1,11 @@
+.\build\application.o: applications/application.c
+.\build\application.o: drivers\board.h
+.\build\application.o: ../../include/rtthread.h
+.\build\application.o: ../../include/rtdef.h
+.\build\application.o: .\rtconfig.h
+.\build\application.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\build\application.o: ../../include/rtdebug.h
+.\build\application.o: ../../include/rtservice.h
+.\build\application.o: ../../include/rtm.h
+.\build\application.o: ../../include/rtthread.h
+.\build\application.o: drivers\led.h
